@@ -83,6 +83,18 @@ The detector was also tested under brightness changes, contrast changes, Gaussia
 
 ## Selected results
 
+### One bottle, four inspection views
+
+The same broken-rim MVTec AD bottle appears in all four views. The heatmap shows anomaly scores. The mask views show the processed prediction, not ground truth.
+
+| Resized input | Anomaly heatmap |
+| --- | --- |
+| ![Bottle with a damaged rim](docs/examples/broken-large/broken_large_resized_image.png) | ![Anomaly heatmap over the same bottle](docs/examples/broken-large/broken_large_heatmap_overlay.png) |
+
+| Predicted mask over the input | Processed binary prediction |
+| --- | --- |
+| ![Defect region overlaid on the bottle](docs/examples/broken-large/broken_large_mask_overlay.png) | ![Binary prediction; white marks flagged pixels](docs/examples/broken-large/broken_large_processed_mask.png) |
+
 ### Image-level detection
 
 | Category | ROC-AUC | Average Precision | Recall | F1 Score |
